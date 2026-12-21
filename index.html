@@ -462,6 +462,22 @@ var assetList = [
         "icon": "data:image/svg+xml,%3Csvg%20width%3D%2222pt%22%20height%3D%2222pt%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%236a8fd8%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%206h10M3%2012h6M3%2018h10%22%2F%3E%3Cpath%20d%3D%22M17%204l1.2%203.3L21.5%208.5%2018.2%209.7%2017%2013l-1.2-3.3L12.5%208.5l3.3-1.2z%22%2F%3E%3Cpath%20d%3D%22M18%2016l.7%201.8%201.8.7-1.8.7L18%2021l-.7-1.8-1.8-.7%201.8-.7z%22%2F%3E%3C%2Fsvg%3E%0A"
     },
     {
+        "title": "$:/plugins/rimir/md-bridge",
+        "description": "Markdown in and out of a wikitext wiki: copy tiddlers as markdown, paste markdown as wikitext",
+        "name": "md bridge",
+        "author": "rimir",
+        "version": "0.0.1",
+        "core-version": ">=5.3.0",
+        "plugin-type": "plugin",
+        "dependents": "$:/plugins/tiddlywiki/markdown",
+        "soft-dependents": "$:/plugins/rimir/outline $:/plugins/rimir/doc-template",
+        "list": "readme documentation settings changelog license",
+        "type": "application/json",
+        "readme": "Markdown in and out of a wikitext wiki. Your notes stay wikitext; markdown is converted at the edges — when you copy content out (to an LLM chat, to a colleague) and when you paste markdown in.\n\n!! Features\n\n* ''Copy as markdown'' — a button in the tiddler toolbar copies the whole tiddler as markdown. Transcluded content is inlined, diagrams go out as fenced code blocks of their source, macro and widget calls are left out.\n* ''Paste markdown'' — a button in the editor toolbar converts the clipboard's markdown to wikitext and inserts it at the cursor. Where the browser does not allow reading the clipboard, its dropdown offers a field to paste into.\n* ''Filter operators'' — `to-markdown` and `from-markdown` for your own buttons and templates.\n* ''Outline'' — with [[rimir/outline|$:/plugins/rimir/outline]], Ctrl-C copies a selection with markdown as its plain text, and Ctrl-Shift-V pastes markdown after the selection.\n\n!! Prerequisites\n\nThe ''tiddlywiki/markdown'' plugin must be installed (its markdown parser is used). Its rendering settings do not matter.\n\n!! Quick start\n\nOpen a tiddler, click ''Copy as markdown'' in its toolbar (or under \"more\"), paste into your chat. To bring an answer back: edit a tiddler, click ''Paste markdown'' in the editor toolbar.\n",
+        "requires-reload": "yes",
+        "icon": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%20width%3D%2248%22%20height%3D%2248%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%2228%22%20width%3D%22116%22%20height%3D%2272%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%234a6fa5%22%20stroke-width%3D%226%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M22%2084V44l14%2016%2014-16v40%22%20fill%3D%22none%22%20stroke%3D%22%234a6fa5%22%20stroke-width%3D%228%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M84%2044v34m-13-13%2013%2013%2013-13%22%20fill%3D%22none%22%20stroke%3D%22%234a6fa5%22%20stroke-width%3D%228%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%2F%3E%0A%3C%2Fsvg%3E%0A"
+    },
+    {
         "title": "$:/plugins/rimir/mermaid",
         "description": "Mermaid diagrams: tiddlers and $$$ blocks of type text/vnd.mermaid, rendered offline",
         "name": "mermaid",
