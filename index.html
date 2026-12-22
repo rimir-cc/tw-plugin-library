@@ -360,6 +360,23 @@ var assetList = [
         "icon": "data:image/svg+xml,%3Csvg%20width%3D%2222pt%22%20height%3D%2222pt%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22teal%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%3Crect%20x%3D%223%22%20y%3D%226%22%20width%3D%2218%22%20height%3D%2214%22%20rx%3D%222%22%2F%3E%0A%3Cpath%20d%3D%22M3%2010%20L21%2010%22%2F%3E%0A%3Cpath%20d%3D%22M8%203%20L16%203%20L18%206%20L6%206%20Z%22%2F%3E%0A%3Ccircle%20cx%3D%228%22%20cy%3D%2215%22%20r%3D%221%22%2F%3E%0A%3Cline%20x1%3D%2211%22%20y1%3D%2215%22%20x2%3D%2217%22%20y2%3D%2215%22%2F%3E%0A%3C%2Fsvg%3E%0A"
     },
     {
+        "title": "$:/plugins/rimir/kind-outline-port",
+        "description": "Bridge outline and kind (and ports): externalize bullets as kind instances, kind's field bar and port handle in the part overlay, labels on typed parts",
+        "name": "kind outline port",
+        "author": "rimir",
+        "version": "0.0.1",
+        "core-version": ">=5.4.0",
+        "source": "https://github.com/rimir-cc/tw-kind-outline-port",
+        "plugin-type": "plugin",
+        "list": "readme documentation settings changelog license",
+        "dependents": "$:/plugins/rimir/kind $:/plugins/rimir/outline",
+        "soft-dependents": "$:/plugins/rimir/ports $:/plugins/rimir/doc-template $:/plugins/rimir/theme",
+        "type": "application/json",
+        "readme": "! kind outline port\n\nBridges [[outline|$:/plugins/rimir/outline]] and [[kind|$:/plugins/rimir/kind]] (and, if installed, [[ports|$:/plugins/rimir/ports]]): take notes as one long bullet list, then turn parts of it into kind instances (a note to inform people, a task) right where they are. The note keeps reading as one list.\n\n!! What it does\n\n* ''Externalize as <kind>'' — outline's block menu (Alt-Enter) offers //Externalize as Note//, //Externalize as Task// … next to //Externalize//. The selected bullet (with its sub-bullets), range or block moves into a new kind instance, created through kind: the kind's title formula and defaults apply, `caption` is the part's first line, `parent` is the note it came from (where the kind allows it). The note shows the part in place. Ctrl-Z takes all of it back.\n* ''kind's bar in the overlay'' — Shift-Enter on a part opens it over the note; its title bar shows kind's field bar (type or \"+ type\", fields, spawn ＋, Connections) and, with ports, the port handle: drag `inform` onto people in the dock.\n* ''Labels'' — every part that is a kind instance shows a small label at its right: the kind's icon and caption and the values of the kind's `kind.stream-fields` (e.g. //Task · open//). Also while you are just reading.\n\nNothing is bound to particular kinds: which kinds are offered is a setting, labels come from each kind's own definition.\n\n!! Prerequisites\n\n* [[rimir/outline|$:/plugins/rimir/outline]] 0.0.27 or later and [[rimir/kind|$:/plugins/rimir/kind]]\n* optional: [[rimir/ports|$:/plugins/rimir/ports]] for the port handle\n\n!! Quick start\n\n# Set the kinds to offer in the settings tab (default: `note task`).\n# In a note, Ctrl-Click a bullet, Alt-Enter, //Externalize as Task//.\n# Shift-Enter on the bullet: edit status, inform, … in the overlay's bar. The label shows the state in the note.\n",
+        "requires-reload": "no",
+        "icon": "data:image/svg+xml,%3Csvg%20width%3D%2222pt%22%20height%3D%2222pt%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22teal%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%206h9%22%2F%3E%3Cpath%20d%3D%22M7%2011h6%22%2F%3E%3Cpath%20d%3D%22M7%2016h4%22%2F%3E%3Crect%20x%3D%2215%22%20y%3D%2212%22%20width%3D%226%22%20height%3D%226%22%20rx%3D%221.5%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%226%22%20r%3D%222%22%2F%3E%3Cpath%20d%3D%22M18%208v4%22%2F%3E%3C%2Fsvg%3E%0A"
+    },
+    {
         "title": "$:/plugins/rimir/kind-streams",
         "description": "Bridge Streams nodes and kind types — assign, identify and edit kind fields from inside the Streams view",
         "name": "kind streams",
